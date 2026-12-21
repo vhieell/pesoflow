@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — PesoFlow</title>
+  <style>
+    :root {
+      --bg: #0D0E12;
+      --surface: #171921;
+      --border: #262A36;
+      --indigo-light: #818CF8;
+      --text: #FFFFFF;
+      --muted: #94A3B8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 28px 16px 64px;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+    }
+    h1 { font-size: 30px; margin-bottom: 6px; }
+    .date { color: var(--muted); font-size: 13px; margin-bottom: 24px; }
+    h2 { font-size: 18px; margin: 22px 0 8px; color: var(--indigo-light); }
+    p, li { color: #CBD5E1; font-size: 14.5px; margin-bottom: 10px; }
+    ul { padding-left: 20px; }
+    a { color: var(--indigo-light); text-decoration: none; }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    footer a { margin: 0 10px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>Privacy Policy</h1>
+      <p class="date">Effective Date: December 22, 2026 &bull; App: PesoFlow</p>
+
+      <p>
+        PesoFlow (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;the app&rdquo;) is committed to protecting your privacy.
+        This Privacy Policy explains how PesoFlow handles your information when you use the Android application.
+      </p>
+
+      <h2>1. Offline-First Local Storage</h2>
+      <p>
+        All financial records you enter—including wallets, transactions, categories, budgets, savings goals,
+        debts, and app lock PIN settings—are stored locally on your Android device using SQLite and Android
+        SharedPreferences. We do not operate a central developer server that collects or stores your financial data.
+      </p>
+
+      <h2>2. Optional Google Sign-In &amp; Google Drive Backup</h2>
+      <p>
+        If you choose to sign in with Google, PesoFlow requests access only to:
+      </p>
+      <ul>
+        <li>Your basic Google profile (name and email address) solely to display your account in the app and verify your identity if you reset a forgotten App Lock PIN.</li>
+        <li>The Google Drive hidden application data folder (<code>https://www.googleapis.com/auth/drive.appdata</code>) solely to save and restore your own encrypted/JSON backup file (<code>pesoflow_backup.json</code>).</li>
+      </ul>
+      <p>
+        PesoFlow cannot view, read, modify, or delete any other files in your Google Drive.
+      </p>
+
+      <h2>3. Google API Services User Data Policy</h2>
+      <p>
+        PesoFlow&rsquo;s use and transfer of information received from Google APIs adheres to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>,
+        including the Limited Use requirements. We do not sell, rent, share, or use your Google user data for advertising or analytics.
+      </p>
+
+      <h2>4. Data Security &amp; App Lock</h2>
+      <p>
+        You may optionally enable a 4-digit PIN App Lock and an offline recovery question. PIN settings are stored locally on your device.
+        Cloud backups are transmitted directly over HTTPS between your device and your personal Google Drive account.
+      </p>
+
+      <h2>5. Data Deletion &amp; Control</h2>
+      <ul>
+        <li><strong>Local Data:</strong> You can delete individual wallets or transactions in the app, or remove all local data by clearing app storage or uninstalling PesoFlow.</li>
+        <li><strong>Google Drive Access:</strong> You can revoke PesoFlow&rsquo;s access and remove hidden app data at any time from your Google Account settings under <em>Security &rarr; Third-party apps with account access</em>.</li>
+      </ul>
+
+      <h2>6. Contact Us</h2>
+      <p>
+        If you have questions about this Privacy Policy, contact us at:
+        <a href="mailto:avhiell09@gmail.com">avhiell09@gmail.com</a>
+      </p>
+    </div>
+
+    <footer>
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </footer>
+  </div>
+</body>
+</html>
